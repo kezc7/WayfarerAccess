@@ -1,0 +1,6 @@
+build/
+releases/
+WayfarerAccess.log
+WayfarerAccess_Preview.png
+*.tmp
+.vs/
